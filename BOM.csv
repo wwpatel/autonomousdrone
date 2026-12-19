@@ -1,38 +1,37 @@
-Part,Qty,Unit price (USD),Total (USD),Link
-4mm carbon fiber sheet 12x12 in,1,105.06,105.06,https://dragonplate.com/4mm-economy-carbon-fiber-sheets
-2.5mm carbon fiber sheet 6x6 in,1,25.00,25.00,https://dragonplate.com/economyplate-carbon-fiber-sheets
-"CNC cutting, both plates (estimate, needs quote)",1,120.00,120.00,https://dragonplate.com/cnc-cutting-service
-"M3 aluminum, M2.5 brass and Pi standoffs (estimate)",1,18.00,18.00,https://www.amazon.com/s?k=M3+aluminum+hex+standoff+assortment+kit
-"M3 and M2.5 screws, nylon lock nuts, M5 lock nuts (estimate)",1,19.00,19.00,https://www.amazon.com/s?k=M3+M2.5+screw+nylon+lock+nut+assortment+kit
-20 mm hook-and-loop battery strap (estimate),2,4.00,8.00,https://www.amazon.com/s?k=20mm+battery+strap+drone
-iFlight XING 2806.5 1300KV motor,4,44.99,179.96,https://pyrodrone.com/search?q=xing+2806.5+1300kv
-Gemfan Flash 7040 3-blade props 4-pack,3,4.99,14.97,https://pyrodrone.com/collections/gemfan-products/products/gemfan-flash-7040-tri-blade-7-prop-4-pack-choose-color
-4-in-1 ESC 6S 60A 30.5mm (Holybro Tekko32 F4),1,79.99,79.99,https://holybro.com/search?q=tekko32+60a
-6S1P 21700 4500mAh pack (Flywoo Explorer P45D),1,49.99,49.99,https://flywoo.net/search?q=explorer+p45d+6s
-Holybro PM02 V3 power module,1,18.99,18.99,https://www.getfpv.com/holybro-apm-power-module-12s-pm02-v3.html
-Holybro UBEC 5A,1,20.99,20.99,https://holybro.com/products/ubec-5a-3-14s
-"XT60, 12/18 AWG wire, JST-GH, heat shrink, solder (estimate)",1,35.00,35.00,https://www.amazon.com/s?k=XT60+connectors+12AWG+silicone+wire+kit
-Holybro Pixhawk 6C Mini,1,176.99,176.99,https://holybro.com/search?q=pixhawk+6c+mini
-Holybro M10 GPS,1,43.99,43.99,https://holybro.com/search?q=m10+gps
-MicoAir MTF-01 optical flow and ToF sensor,1,32.99,32.99,https://pyrodrone.com/search?q=mtf-01
-RadioMaster RP1 ELRS 2.4GHz receiver,1,18.99,18.99,https://radiomasterrc.com/collections/wt100/products/rp1-expresslrs-2-4ghz-nano-receiver
-9 g servo (estimate),1,6.00,6.00,https://www.amazon.com/s?k=9g+micro+servo
-Raspberry Pi 5 4GB,1,110.00,110.00,https://www.raspberrypi.com/products/raspberry-pi-5/
-Raspberry Pi 5 Active Cooler,1,5.00,5.00,https://www.raspberrypi.com/products/active-cooler/
-microSD card 64GB (estimate),1,10.00,10.00,https://www.amazon.com/s?k=64GB+microSD+card
-Raspberry Pi Global Shutter Camera,1,63.75,63.75,https://www.raspberrypi.com/products/raspberry-pi-global-shutter-camera/
-M12 lens with C-mount adapter (estimate),1,25.00,25.00,https://www.amazon.com/s?k=M12+lens+C+mount+adapter+Raspberry+Pi+global+shutter
-22-pin camera FFC cable (estimate),1,6.00,6.00,https://www.amazon.com/s?k=Raspberry+Pi+5+22+pin+camera+cable
-Polymaker PETG 1kg,1,19.99,19.99,https://www.staples.com/polymaker-petg-filament-1-75mm-1kg-grey-pb05003/product_24795084
-TPU filament (estimate),1,22.00,22.00,https://www.amazon.com/s?k=TPU+filament+1.75mm+95A
-Nylon filament (estimate),1,28.00,28.00,https://www.amazon.com/s?k=nylon+filament+1.75mm
-RadioMaster Pocket ELRS transmitter,1,64.99,64.99,https://www.racedayquads.com/products/radiomaster-pocket-edgetx-rc-transmitter-choose-version?aff=2
-ToolkitRC M6D dual 6S charger,1,69.99,69.99,https://www.racedayquads.com/products/toolkitrc-m6d-500w-15a-1-6s-dc-dual-smart-charger-limited-edition
-12-28V DC power supply (estimate),1,35.00,35.00,https://www.amazon.com/s?k=24V+DC+power+supply+10A
-USB-TTL adapter (estimate),1,8.00,8.00,https://www.amazon.com/s?k=USB+TTL+adapter+CP2102
-Fire-safe LiPo bag (estimate),1,12.00,12.00,https://www.amazon.com/s?k=LiPo+safe+bag
-Hex drivers and small hand tools (estimate),1,40.00,40.00,https://www.amazon.com/s?k=hex+driver+set+drone+tools
-Parts subtotal,,,1493.63,
-Shipping and tax (10%),,,149.36,
-Contingency (10%),,,149.36,
-Total,,,1792.35,
+Part,Exact model,Qty,Unit price (USD),Total (USD),Basis,Link
+"Carbon fiber nylon filament, 0.5 kg","Polymaker Fiberon PA6-CF20, 1.75 mm, black",2,46.54,93.08,Estimate,https://www.matterhackers.com/store/l/polymaker-fiberon-pa6-cf20-black-carbon-fiber-filament-175mm/sk/MU76LUVC
+Hardened steel nozzle (match your printer),"Bambu Lab hotend, hardened steel 0.4 mm (FAH019 for A1 series)",1,19.95,19.95,Estimate,https://www.3DFuel.com/collections/all/products/bambu-lab-hotend-with-hardened-steel-nozzle-0-4mm
+Filament dryer (nylon must be dry),SUNLU S2 filament dryer,1,40.00,40.00,Estimate,https://www.amazon.com/s?k=SUNLU+S2+filament+dryer
+Standoffs,M3 aluminum hex standoff kit plus M2.5 brass standoff kit,1,18.00,18.00,Estimate,https://www.amazon.com/s?k=M3+aluminum+hex+standoff+assortment+kit
+Screws and nuts,"M3 and M2.5 screw kit with nylon lock nuts, M5 lock nuts",1,19.00,19.00,Estimate,https://www.amazon.com/s?k=M3+M2.5+screw+nylon+lock+nut+assortment+kit
+Battery straps,20 mm hook-and-loop battery strap,2,4.00,8.00,Estimate,https://www.amazon.com/s?k=20mm+battery+strap+drone
+Motors,iFlight XING 2806.5 1300KV,4,40.99,163.96,Listed,https://www.racedayquads.com/products/iflight-xing-2806-5-race-motor-1300kv-1800kv
+Propellers (4-pack),"Gemfan Flash 7040 3-blade, 7 inch",3,3.99,11.97,Listed,https://racedayquads.com/products/gemfan-flash-7040-tri-blade-7-prop-4-pack-choose-your-color
+4-in-1 ESC,Holybro Tekko32 F4 4in1 60A ESC,1,79.99,79.99,Listed,https://holybro.com/products/tekko32-f4-4in1-60a-esc
+Battery,Flywoo Explorer BAK P45D 21700 6S1P 4500mAh Lionpack,1,49.99,49.99,"Listed, verify price",https://www.flywoo.net/products/flywoo-explorer-molicell-p45b-21700-6s1p-4500mah-lionpack-battery
+Power module,Holybro PM02 V3 12S power module,1,18.99,18.99,Listed,https://www.getfpv.com/holybro-apm-power-module-12s-pm02-v3.html
+5 V regulator for the Pi,Holybro UBEC 5A (3-14S),1,20.99,20.99,Listed,https://holybro.com/products/ubec-5a-3-14s
+"Connectors, wire, heat shrink, solder","XT60 connectors, 12 and 18 AWG silicone wire, heat shrink kit",1,35.00,35.00,Estimate,https://www.amazon.com/s?k=XT60+connectors+12AWG+silicone+wire+kit
+Flight controller,"Holybro Pixhawk 6C Mini (buy from Holybro, link is the spec page)",1,176.99,176.99,"Listed, no product page found",https://docs.px4.io/main/en/flight_controller/pixhawk6c_mini
+GPS,"Holybro M10 GPS (10-pin, SKU 12040)",1,43.99,43.99,Listed,https://holybro.com/products/m10-gps
+Optical flow and range sensor,MicoAir MTF-01 (auto protocol version),1,32.99,32.99,Listed,https://pyrodrone.com/collections/in-stock-items-only/products/micoair-mtf-01-optical-flow-8m-range-2in1-sensor
+Receiver,RadioMaster RP1 V2 ELRS 2.4GHz nano receiver,1,18.99,18.99,Listed,https://radiomasterrc.com/collections/wt100/products/rp1-expresslrs-2-4ghz-nano-receiver
+Payload servo,MG90S 9 g metal gear micro servo,1,6.00,6.00,Estimate,https://www.amazon.com/s?k=MG90S+9g+micro+servo
+Computer,Raspberry Pi 5 4GB,1,110.00,110.00,Listed,https://www.raspberrypi.com/products/raspberry-pi-5/
+Cooler,Raspberry Pi 5 Active Cooler,1,5.00,5.00,Listed,https://www.raspberrypi.com/products/active-cooler/
+Storage,SanDisk Ultra 64GB microSD,1,10.00,10.00,Estimate,https://www.amazon.com/s?k=SanDisk+Ultra+64GB+microSD
+Camera,Raspberry Pi Global Shutter Camera,1,63.75,63.75,"Estimate, verify price",https://www.raspberrypi.com/products/raspberry-pi-global-shutter-camera/
+Lens with adapter,Arducam LN024 50 degree 1/2.3 inch M12 lens with adapter,1,13.66,13.66,Listed,https://www.robotshop.com/products/50-1-23-inch-m12-lens-w-lens-adapter-raspberry-pi-hq-camera
+Camera cable,"Raspberry Pi 5 FPC camera cable, 22-pin to 15-pin, 200 mm",1,2.70,2.70,Listed,https://www.adafruit.com/products/5818
+"Filament for legs, guards, covers, mounts","Polymaker PETG 1.75 mm, 1 kg, grey (PB05003)",1,19.99,19.99,Listed,https://www.staples.com/polymaker-petg-filament-1-75mm-1kg-grey-pb05003/product_24795084
+Flexible filament for foot pads,"SUNLU TPU 95A, 1.75 mm, 1 kg",1,22.36,22.36,Listed,https://www.3djake.com/sunlu/tpu-95a-gray
+Transmitter,RadioMaster Pocket ELRS (EdgeTX),1,64.99,64.99,Listed,https://www.racedayquads.com/products/radiomaster-pocket-edgetx-rc-transmitter-choose-version?aff=2
+Battery charger,ToolkitRC M6D 500W 15A 1-6S dual charger,1,69.99,69.99,Listed,https://www.racedayquads.com/products/toolkitrc-m6d-500w-15a-1-6s-dc-dual-smart-charger-limited-edition
+Charger power supply,24 V 10 A DC power supply,1,35.00,35.00,Estimate,https://www.amazon.com/s?k=24V+DC+power+supply+10A
+Flow sensor setup cable,CP2102 USB-TTL adapter,1,8.00,8.00,Estimate,https://www.amazon.com/s?k=USB+TTL+adapter+CP2102
+Battery safety,Fire-safe LiPo bag,1,12.00,12.00,Estimate,https://www.amazon.com/s?k=LiPo+safe+bag
+Tools,Hex driver set and small hand tools,1,40.00,40.00,Estimate,https://www.amazon.com/s?k=hex+driver+set+drone+tools
+Parts subtotal,,,,1335.32,,
+Shipping and tax (10%),,,,133.53,,
+Contingency (10%),,,,133.53,,
+Total,,,,1602.38,,
