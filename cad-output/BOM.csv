@@ -1,0 +1,127 @@
+item,group,qty,mass_g_total,dimension_source,part_names
+"Bottom plate, 4 mm carbon fiber (unibody arms)",frame,1,204.9,custom,frame_bottom_plate
+"Top plate, 2.5 mm carbon fiber",frame,1,59.2,custom,frame_top_plate
+"M3 hex standoff, aluminum (various lengths)",hardware,14,14.0,catalog,standoff_outer_0;standoff_outer_1;standoff_stack_a_0;standoff_stack_b_0 ...
+M2.5 x 6 brass hex standoff,hardware,4,4.4,catalog,standoff_pi_0;standoff_pi_1;standoff_pi_2;standoff_pi_3
+iFlight XING 2806.5 1300KV motor,propulsion,12,216.0,"datasheet:35.06x21.3, 54 g",motor_FL_stator_base;motor_FL_bell;motor_FL_shaft;motor_FR_stator_base ...
+Prop spacer washer,propulsion,4,1.2,custom,prop_washer_FL;prop_washer_FR;prop_washer_RL;prop_washer_RR
+7040 3-blade 7 inch propeller,propulsion,4,36.0,approx mass,prop_FL_CW;prop_FR_CCW;prop_RL_CCW;prop_RR_CW
+M5 lock nut,hardware,4,6.5,catalog,prop_nut_FL;prop_nut_FR;prop_nut_RL;prop_nut_RR
+"Landing leg (printed, PETG)",printed,4,37.9,custom,leg_FL;leg_FR;leg_RL;leg_RR
+TPU foot pad,printed,4,20.4,custom,leg_foot_FL;leg_foot_FR;leg_foot_RL;leg_foot_RR
+"Prop guard (printed, PETG)",printed,4,94.9,custom,guard_FL;guard_FR;guard_RL;guard_RR
+18 AWG silicone motor lead bundle,wiring,4,24.0,approx,motor_leads_FL;motor_leads_FR;motor_leads_RL;motor_leads_RR
+"4-in-1 ESC PCB (6S, 36 x 36, 30.5 pattern)",electronics,1,22.0,approx dims; verify vendor,esc_pcb
+ESC power MOSFETs (24x DFN3.3) + header,electronics,1,0.0,approx,esc_mosfets_mcu
+"ESC MOSFET tabs, crystals, cap tops",electronics,1,0.0,approx,esc_mosfet_tabs
+ESC motor / battery solder pads + pins,electronics,1,0.0,approx,esc_gold_pads
+ESC exposed copper runs,electronics,1,0.0,approx,esc_copper
+ESC silkscreen and cap vent marks,electronics,1,0.0,approx,esc_silkscreen
+ESC electrolytic bulk caps 8 x 12 (2x),electronics,1,4.0,approx,esc_bulk_caps
+ESC MLCC capacitors (top),electronics,1,0.0,approx,esc_passives_cap
+ESC resistors / shunt (top),electronics,1,0.0,approx,esc_passives_res
+"ESC MCU, gate drivers, buck (underside)",electronics,1,2.0,approx,esc_underside_ics
+ESC passives (underside),electronics,1,0.0,approx,esc_underside_passives
+FC carrier plate (printed),printed,1,4.6,custom,fc_carrier
+"Holybro Pixhawk 6C Mini case, lower half",electronics,1,8.0,"datasheet:53.3x39x16.2, 39.2 g",pixhawk_case_bottom
+"Holybro Pixhawk 6C Mini case, upper half",electronics,1,8.0,"datasheet:53.3x39x16.2, 39.2 g",pixhawk_case_top
+Pixhawk 6C Mini label,electronics,1,0.0,approx,pixhawk_label
+Pixhawk label accent stripe,electronics,1,0.0,approx,pixhawk_label_marks
+"Pixhawk 6C Mini main board (dark blue, inside case)",electronics,1,23.2,approx internal layout,pixhawk_pcb
+"STM32H743 MCU, IMUs, baro, FRAM, regulators",electronics,1,0.0,approx,pixhawk_ics
+"Crystals, USB-C shell, ESD can",electronics,1,0.0,approx,pixhawk_ic_metal
+"Pads, connector pins, PWM pins",electronics,1,0.0,approx,pixhawk_gold
+"JST-GH connectors (POWER1, TELEM1/2, GPS1/2, CAN1/2, I2C) + PWM header",electronics,1,0.0,Holybro ports page (types/pin counts); positions approx,pixhawk_connectors
+Pixhawk board silkscreen,electronics,1,0.0,approx,pixhawk_silk
+Pixhawk resistors,electronics,1,0.0,approx,pixhawk_passives_res
+Pixhawk MLCC capacitors,electronics,1,0.0,approx,pixhawk_passives_cap
+"Power module / 5 V BEC board (PM-class, verify vendor)",electronics,1,14.0,approx,pm_pcb
+"BEC controller, inductor, POWER1 connector",electronics,1,3.0,approx,pm_ics
+BEC output electrolytic,electronics,1,3.0,approx,pm_cap
+BEC pads and POWER1 pins,electronics,1,0.0,approx,pm_pads
+BEC passives,electronics,1,0.0,approx,pm_passives
+BEC shunt resistor,electronics,1,0.0,approx,pm_shunt
+Raspberry Pi 5 4GB (PCB),electronics,1,40.0,"standard 85x56, holes 58x49 (3.5 mm from front edge)",pi5_pcb
+"BCM2712 support, LPDDR4X, RP1, PMIC, flash",electronics,1,0.0,approx,pi5_silicon
+"Pi 5 USB/Ethernet/HDMI/USB-C shells, SoC lid, WiFi can, microSD",electronics,1,0.0,approx,pi5_metal
+USB 3 tongues (blue),electronics,1,0.0,approx,pi5_usb3_inserts
+"Pi 5 GPIO housing, FPC/JST connectors, USB2 tongues",electronics,1,0.0,approx,pi5_black_plastics
+"Pi 5 GPIO pins, RJ45 contacts, FPC contacts",electronics,1,0.0,approx,pi5_gold
+Pi 5 FPC latches,electronics,1,0.0,approx,pi5_fpc_latches
+Pi 5 resistors,electronics,1,0.0,approx,pi5_passives_res
+Pi 5 MLCC capacitors,electronics,1,0.0,approx,pi5_passives_cap
+Pi 5 active cooler baseplate,electronics,1,3.0,approx,pi5_cooler_base
+Pi 5 active cooler heatsink fins,electronics,1,5.0,approx,pi5_cooler_fins
+Pi 5 active cooler push pins,electronics,1,0.0,approx,pi5_cooler_pins
+Pi 5 cooler blower frame + hub,electronics,1,2.0,approx,pi5_fan_frame
+Pi 5 cooler fan blades,electronics,1,0.0,approx,pi5_fan_blades
+"Pi 5 cover (printed, PETG) with fan opening, GPIO slot and port windows",printed,1,4.3,custom,pi_case_cover
+"M2.5 male-female hex standoff, 16 mm (Pi cover)",hardware,4,3.8,catalog,standoff_pi_up_0;standoff_pi_up_1;standoff_pi_up_2;standoff_pi_up_3
+"Global shutter camera board (Pi GS class, 25 x 24)",electronics,1,8.0,approx,camera_pcb
+Global shutter image sensor,electronics,1,3.0,approx,camera_sensor
+M12 lens holder,electronics,1,2.0,approx,camera_lens_holder
+M12 lens barrel,electronics,1,3.0,approx,camera_lens_barrel
+M12 thread rings + iris,electronics,1,0.0,approx,camera_lens_threads
+Lens focus ring,electronics,1,1.0,approx,camera_focus_ring
+Coated front element,electronics,1,0.0,approx,camera_front_glass
+22-pin FPC connector (camera),electronics,1,0.0,approx,camera_ffc_connector
+FFC ribbon stub (route to Pi CSI port in harness),electronics,1,0.0,approx,camera_ffc_ribbon
+Camera mounting pads,electronics,1,0.0,approx,camera_gold
+Camera passives,electronics,1,0.0,approx,camera_passives
+Camera resistors,electronics,1,0.0,approx,camera_resistors
+Front bulkhead and camera mount (printed),printed,1,3.6,custom,bulkhead_front
+GPS mast (printed),printed,1,6.0,custom,gps_mast
+"Holybro M10 GPS (compass + safety switch), puck housing",electronics,1,18.0,approx dims; verify Holybro dimension page,gps_base
+GPS top cover,electronics,1,0.0,approx,gps_cap
+GPS seam ring,electronics,1,0.0,approx,gps_groove
+GPS ceramic patch 25 x 25,electronics,1,0.0,25 x 25 patch (Holybro spec),gps_patch
+GPS patch ground plane,electronics,1,0.0,approx,gps_patch_metal
+GPS direction arrow,electronics,1,0.0,approx,gps_arrow
+GPS safety switch housing,electronics,1,0.0,approx,gps_safety_switch
+GPS safety button,electronics,1,0.0,approx,gps_safety_button
+GPS status LEDs,electronics,1,0.0,approx,gps_leds
+GPS 10-pin JST-GH plug,electronics,1,0.0,Holybro ports page,gps_connector
+GPS cable stub (10-wire),electronics,1,2.0,approx,gps_cable_stub
+Flow sensor bracket (printed),printed,1,1.6,custom,flow_bracket
+MicoAir MTF-01 optical flow + ToF,electronics,1,4.5,"datasheet:29.3x17x15, 4.5 g",mtf01_body
+MTF-01 board visible through vent,electronics,1,0.0,approx,mtf01_pcb_window
+MTF-01 flow camera lens,electronics,1,0.0,datasheet,mtf01_flow_lens
+MTF-01 lens retaining ring,electronics,1,0.0,approx,mtf01_flow_ring
+MTF-01 lens glass,electronics,1,0.0,approx,mtf01_flow_glass
+MTF-01 ToF window (IR filter red),electronics,1,0.0,datasheet,mtf01_tof
+MTF-01 ToF TX/RX apertures,electronics,1,0.0,approx,mtf01_tof_apertures
+MTF-01 JST-GH plug,electronics,1,0.0,approx,mtf01_connector
+MTF-01 connector pins,electronics,1,0.0,approx,mtf01_pins
+MTF-01 cable stub,electronics,1,1.0,approx,mtf01_cable
+"6S1P 21700 Li-ion pack, 4500 mAh class",electronics,1,435.0,approx; 6 x 70 g cells + wrap,battery_6s1p_21700
+Battery label,electronics,1,0.0,approx,battery_label
+"Battery strap, 20 mm hook-and-loop",hardware,2,8.0,catalog,battery_strap_0;battery_strap_1
+"XT60 connector (battery side, yellow housing)",wiring,1,6.0,catalog XT60 15.6 x 8 x 16,xt60_plug
+12 AWG silicone lead (red) battery to ESC,wiring,1,8.0,approx,lead_positive
+12 AWG silicone lead (black) battery to ESC,wiring,1,8.0,approx,lead_negative
+Solder joints on ESC battery pads,wiring,1,0.0,approx,lead_solder_joints
+ELRS 2.4 GHz receiver PCB,electronics,1,1.2,approx,rx_pcb
+ELRS ESP8285 + SX1281,electronics,1,0.0,approx,rx_ics
+ELRS crystal,electronics,1,0.0,approx,rx_crystal
+ELRS solder pads,electronics,1,0.0,approx,rx_pads
+ELRS receiver heat-shrink sleeve (translucent),electronics,1,0.8,approx,rx_heatshrink
+ELRS antenna sleeve (dipole),electronics,1,1.0,approx,rx_antenna
+Hook mount plate (printed),printed,1,3.8,custom,hook_plate
+Servo cradle (printed),printed,1,3.8,custom,hook_servo_cradle
+"J hook (printed, nylon recommended)",printed,1,1.9,custom,hook_body
+9 g micro servo (latch),electronics,1,9.0,approx 23 x 12.2 x 22,servo_9g
+Servo output,electronics,1,0.0,approx,servo_spline
+Servo horn,electronics,1,1.0,approx,servo_horn
+Latch arm,hardware,1,1.2,custom,latch_arm
+M3 x 6 socket cap screw (motor),fastener,16,8.0,catalog,scr_motor_FL_-1-1;scr_motor_FL_-11;scr_motor_FL_1-1;scr_motor_FL_11 ...
+M3 x 12 socket cap screw (guard tab),fastener,8,5.6,catalog,scr_tab_FL_1;scr_tab_FL_-1;scr_tab_FR_1;scr_tab_FR_-1 ...
+M3 nylon lock nut,fastener,26,5.2,catalog,nut_tab_FL_1;nut_tab_FL_-1;nut_leg_FL_1;nut_leg_FL_-1 ...
+M3 x 10 socket cap screw (leg),fastener,8,4.8,catalog,scr_leg_FL_1;scr_leg_FL_-1;scr_leg_FR_1;scr_leg_FR_-1 ...
+M3 x 6 socket cap screw,fastener,12,4.8,catalog,scr_outer_top_0;scr_outer_bot_0;scr_outer_top_1;scr_outer_bot_1 ...
+M3 x 5 flat-head screw (carrier),fastener,4,1.2,catalog,scr_carrier_low_0;scr_carrier_low_1;scr_carrier_low_2;scr_carrier_low_3
+M2.5 x 5 pan head screw (Pi cover),fastener,4,0.8,catalog,scr_pi_lid_0;scr_pi_lid_1;scr_pi_lid_2;scr_pi_lid_3
+M2.5 x 5 screw (Pi),fastener,4,0.8,catalog,scr_pi_bot_0;scr_pi_bot_1;scr_pi_bot_2;scr_pi_bot_3
+M3 x 12 socket cap screw (hook),fastener,4,2.8,catalog,scr_hook_0;scr_hook_1;scr_hook_2;scr_hook_3
+M3 x 8 socket cap screw (flow bracket),fastener,2,1.0,catalog,scr_flow_0;scr_flow_1
+M3 x 8 socket cap screw (bulkhead),fastener,4,2.0,catalog,scr_bulk_low_0;scr_bulk_up_0;scr_bulk_low_1;scr_bulk_up_1
+M3 x 8 socket cap screw (mast),fastener,2,1.0,catalog,scr_mast_0;scr_mast_1
