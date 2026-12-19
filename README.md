@@ -6,6 +6,8 @@ An ArduPilot flight controller (Pixhawk 6C Mini) flies it. A Raspberry Pi 5 with
 
 ![Full model](cad-output/renders/view_front_right.png)
 
+**Onshape CAD:** [Open the model in Onshape](https://cad.onshape.com/documents/199b52ee695484553076b573/w/19d773ce79bef1a0947cee76/e/ffe922590b9f47bf8834c472?renderMode=0&uiState=6b26d3f585a55f7dfb1bdce6)
+
 ## Design
 
 - Custom carbon fiber frame with four unibody arms cut into the bottom plate, plus a top plate
@@ -26,6 +28,7 @@ There is no custom PCB in this build. Every board is an off-the-shelf part.
 
 ## Files
 
+- Onshape document: see the link at the top
 - `cad-source/`: CadQuery scripts that generate the model. Run `assemble.py` to rebuild everything.
 - `cad-output/drone_assembly.step`: full assembly including electronics
 - `cad-output/electronics/`: one STEP file per electronic part
