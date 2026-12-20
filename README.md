@@ -10,7 +10,7 @@ An ArduPilot flight controller (Pixhawk 6C Mini) flies it. A Raspberry Pi 5 with
 
 ## Design
 
-- Frame printed in carbon fiber nylon (PA6-CF): four arms bolted to a printed center body, plus a top plate (CAD currently shows the carbon plate version)
+- Frame printed in carbon fiber nylon (PA12-CF): four arms bolted to a printed center body, plus a top plate (CAD currently shows the carbon plate version)
 - Custom 3D printed parts: legs, prop guards, Pi cover, bulkhead, GPS mast, flow sensor bracket, flight controller carrier (PETG), foot pads (TPU), payload hook (nylon)
 - 260 CAD parts, every electronic component modeled from datasheet dimensions (size and mounting holes match, fine detail does not)
 - 0 collisions across 338 checked part pairs, about 1.49 kg total, center of gravity near the middle of the frame
@@ -40,4 +40,4 @@ There is no custom PCB in this build. Every board is an off-the-shelf part.
 
 ## Bill of materials
 
-Full purchase list with prices and links: [BOM.csv](BOM.csv). Total with shipping, tax and contingency: **$1,602.38**. Lines marked "estimate" are typical market prices, not quotes.
+Full purchase list with prices and links: [BOM.csv](BOM.csv). Total with shipping, tax and contingency: **$1,550.69**. Lines marked "estimate" are typical market prices, not quotes.

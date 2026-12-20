@@ -1,5 +1,5 @@
 Part,Exact model,Qty,Unit price (USD),Total (USD),Basis,Link
-"Carbon fiber nylon filament, 0.5 kg","Polymaker Fiberon PA6-CF20, 1.75 mm, black",2,46.54,93.08,Estimate,https://www.matterhackers.com/store/l/polymaker-fiberon-pa6-cf20-black-carbon-fiber-filament-175mm/sk/MU76LUVC
+"Carbon fiber nylon filament, 1 kg","SUNLU PA12-CF20 (nylon 12, 20% carbon fiber), 1.75 mm, black, 1 kg",1,50.00,50.00,"Price from your cart, flash sale may apply",https://sunlu.com/products/nylon-12-carbon-fiber-pa12-cf-3d-printer-filament-1kg
 Hardened steel nozzle (match your printer),"Bambu Lab hotend, hardened steel 0.4 mm (FAH019 for A1 series)",1,19.95,19.95,Estimate,https://www.3DFuel.com/collections/all/products/bambu-lab-hotend-with-hardened-steel-nozzle-0-4mm
 Filament dryer (nylon must be dry),SUNLU S2 filament dryer,1,40.00,40.00,Estimate,https://www.amazon.com/s?k=SUNLU+S2+filament+dryer
 Standoffs,M3 aluminum hex standoff kit plus M2.5 brass standoff kit,1,18.00,18.00,Estimate,https://www.amazon.com/s?k=M3+aluminum+hex+standoff+assortment+kit
@@ -31,7 +31,7 @@ Charger power supply,24 V 10 A DC power supply,1,35.00,35.00,Estimate,https://ww
 Flow sensor setup cable,CP2102 USB-TTL adapter,1,8.00,8.00,Estimate,https://www.amazon.com/s?k=USB+TTL+adapter+CP2102
 Battery safety,Fire-safe LiPo bag,1,12.00,12.00,Estimate,https://www.amazon.com/s?k=LiPo+safe+bag
 Tools,Hex driver set and small hand tools,1,40.00,40.00,Estimate,https://www.amazon.com/s?k=hex+driver+set+drone+tools
-Parts subtotal,,,,1335.32,,
-Shipping and tax (10%),,,,133.53,,
-Contingency (10%),,,,133.53,,
-Total,,,,1602.38,,
+Parts subtotal,,,,1292.24,,
+Shipping and tax (10%),,,,129.22,,
+Contingency (10%),,,,129.22,,
+Total,,,,1550.68,,
